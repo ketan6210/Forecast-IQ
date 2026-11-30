@@ -1,0 +1,32 @@
+[
+  {
+    "control": "naive/all",
+    "treatment": "xgboost/365",
+    "absolute_WAPE_improvement": 0.14982681867840084,
+    "relative_improvement": 0.19662172543305503,
+    "CI_low": 0.04111536529570335,
+    "CI_high": 0.25570594648972167,
+    "p": 0.0052,
+    "holm_p": 0.0156
+  },
+  {
+    "control": "moving_average/all",
+    "treatment": "xgboost/365",
+    "absolute_WAPE_improvement": -0.013067524043469796,
+    "relative_improvement": -0.021811521665654483,
+    "CI_low": -0.08027815568045833,
+    "CI_high": 0.04559540700253607,
+    "p": 0.6885,
+    "holm_p": 0.6885
+  },
+  {
+    "control": "ets/all",
+    "treatment": "xgboost/365",
+    "absolute_WAPE_improvement": -0.04187325968462144,
+    "relative_improvement": -0.07342252876915477,
+    "CI_low": -0.08415397119593568,
+    "CI_high": -0.010765715461715364,
+    "p": 0.0272,
+    "holm_p": 0.0544
+  }
+]

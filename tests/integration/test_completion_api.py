@@ -64,6 +64,74 @@ def test_kaggle_aliases_do_not_override_canonical_columns(client, series):
     assert analytics["total_units"] == float(series.units_sold.sum())
 
 
+def test_retail_inventory_headers_upload_and_forecast(client, series):
+    frame = series.rename(
+        columns={
+            "date": "Date",
+            "store_id": "Store ID",
+            "product_id": "Product ID",
+            "units_sold": "Units Sold",
+            "price": "Price",
+        }
+    )
+    frame["Category"] = "Groceries"
+    frame["Region"] = "North"
+    frame["Inventory Level"] = 100
+    frame["Demand Forecast"] = 999999
+    frame["Discount"] = 20
+    frame["Holiday/Promotion"] = 0
+    data = upload(
+        client,
+        frame,
+        date_column="date",
+        target_column="units_sold",
+        store_column="store_id",
+        product_column="product_id",
+        price_column="price",
+    )
+    assert data["validation_status"] == "PASS"
+    assert data["column_mapping"]["units_sold"] == "Units Sold"
+    assert data["column_mapping"]["inventory"] == "Inventory Level"
+    options = client.get(f"/datasets/{data['dataset_id']}/options").json()
+    assert options["store_products"] == {"S1": ["P1"]}
+    assert options["categories"] == ["Groceries"]
+    analytics = client.get(f"/analytics/{data['dataset_id']}").json()
+    assert analytics["total_units"] == float(series.units_sold.sum())
+    forecast = client.post(
+        "/forecast",
+        json={
+            "dataset_id": data["dataset_id"],
+            "store_id": "S1",
+            "product_id": "P1",
+            "horizon": 7,
+        },
+    )
+    assert forecast.status_code == 200, forecast.text
+    assert len(forecast.json()["forecast"]) == 7
+
+
+def test_retail_headers_respect_explicit_target_and_canonical_columns(client, series):
+    frame = series.copy()
+    for canonical, alias in {
+        "date": "Date",
+        "store_id": "Store ID",
+        "product_id": "Product ID",
+        "units_sold": "Units Sold",
+    }.items():
+        frame[alias] = frame[canonical]
+    frame["Units Sold"] = 999999
+    data = upload(client, frame)
+    assert data["column_mapping"].get("units_sold", "units_sold") == "units_sold"
+    analytics = client.get(f"/analytics/{data['dataset_id']}").json()
+    assert analytics["total_units"] == float(series.units_sold.sum())
+    frame = frame.drop(columns=["date", "store_id", "product_id", "units_sold"])
+    frame["observed_demand"] = series.units_sold * 2
+    data = upload(client, frame, target_column="observed_demand")
+    assert data["column_mapping"]["units_sold"] == "observed_demand"
+    analytics = client.get(f"/analytics/{data['dataset_id']}").json()
+    assert analytics["total_units"] == float(frame.observed_demand.sum())
+
+
 def test_kaggle_aliases_respect_explicit_target_mapping(client, series):
     frame = series.rename(
         columns={"store_id": "store", "product_id": "item", "units_sold": "sales"}

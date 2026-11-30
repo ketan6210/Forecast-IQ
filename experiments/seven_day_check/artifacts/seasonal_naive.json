@@ -1,0 +1,78 @@
+{
+  "model_version": "2.0.0",
+  "training_timestamp": "2026-11-26T20:43:15.280105+00:00",
+  "forecast_horizon": 7,
+  "frequency": "D",
+  "external_features": [],
+  "dataset_id": "offline-retail",
+  "store_id": "S004",
+  "product_id": "P0016",
+  "training_date_range": {
+    "start": "2022-01-01",
+    "end": "2023-09-01",
+    "periods": 609
+  },
+  "dataset_sha256": "4237ceca2eff3a81f3a4b57f813c376a71d1aee7a24672c3f1bd417163313d5d",
+  "seed": 42,
+  "python": "3.12.13",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1"
+  },
+  "model_name": "seasonal_naive",
+  "features": [],
+  "hyperparameters": {},
+  "fitted_parameters": {},
+  "backtest_metrics": {
+    "mae": {
+      "mean": 99.19047619047619,
+      "median": 99.0,
+      "std": 6.287878415331071,
+      "best_fold": 3,
+      "worst_fold": 2,
+      "defined_folds": 3
+    },
+    "rmse": {
+      "mean": 129.2016115802459,
+      "median": 138.01500953571266,
+      "std": 20.840919342233573,
+      "best_fold": 3,
+      "worst_fold": 2,
+      "defined_folds": 3
+    },
+    "wape": {
+      "mean": 0.9524298991695419,
+      "median": 0.7085330776605945,
+      "std": 0.5772792861258272,
+      "best_fold": 3,
+      "worst_fold": 1,
+      "defined_folds": 3
+    },
+    "smape": {
+      "mean": 0.9079010134677,
+      "median": 0.8785212031584587,
+      "std": 0.1725879503032279,
+      "best_fold": 3,
+      "worst_fold": 1,
+      "defined_folds": 3
+    },
+    "mase": {
+      "mean": 0.7989935449909863,
+      "median": 0.7956421452714956,
+      "std": 0.05003935516587382,
+      "best_fold": 3,
+      "worst_fold": 2,
+      "defined_folds": 3
+    }
+  },
+  "tuning_duration_seconds": 0.0008709580288268626,
+  "search_method": "single_configuration",
+  "tuning_seed": 42,
+  "production_fit_seconds": 5.933298962190747e-05,
+  "file": "seasonal_naive.joblib",
+  "sha256": "0983cc17b1c107f656f2f1b79a17c0434e084398bd48a98e6f3ea53d3b56eb98"
+}

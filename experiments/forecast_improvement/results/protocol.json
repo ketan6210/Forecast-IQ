@@ -1,0 +1,82 @@
+{
+  "version": 2,
+  "series": "S004/P0016",
+  "seed": 20261126,
+  "horizon_days": 7,
+  "weeks": {
+    "warmup": [
+      "2023-04-25",
+      "2023-07-17"
+    ],
+    "development": [
+      "2023-07-18",
+      "2023-10-09"
+    ],
+    "evaluation": [
+      "2023-10-10",
+      "2024-01-01"
+    ]
+  },
+  "candidates": [
+    "naive/all",
+    "seasonal_naive/all",
+    "moving_average/all",
+    "train_mean/90",
+    "train_mean/180",
+    "train_mean/365",
+    "train_mean/all",
+    "train_median/90",
+    "train_median/180",
+    "train_median/365",
+    "train_median/all",
+    "ets/90",
+    "ets/180",
+    "ets/365",
+    "ets/all",
+    "lightgbm/90",
+    "lightgbm/180",
+    "lightgbm/365",
+    "lightgbm/all",
+    "xgboost/90",
+    "xgboost/180",
+    "xgboost/365",
+    "xgboost/all",
+    "lgb_basic/90",
+    "lgb_basic/180",
+    "lgb_basic/365",
+    "lgb_basic/all",
+    "lgb_external/90",
+    "lgb_external/180",
+    "lgb_external/365",
+    "lgb_external/all"
+  ],
+  "selection": "lowest pooled development daily WAPE; ties broken by name then window",
+  "calibration": "per configuration, choose K in [4, 8, 12] prior weeks and P50 mode in ['raw', 'shift'] by development mean pinball loss",
+  "comparators": [
+    "naive/all",
+    "moving_average/all",
+    "ets/all",
+    "train_mean/all"
+  ],
+  "inference": "exact two-sided paired sign-flip test on 12 weekly absolute-error differences, Holm across comparators; circular 2-week block bootstrap 95% interval",
+  "mase_scale": "mean |y_t - y_(t-7)| over history before 2023-07-18 = 124.16",
+  "inventory": {
+    "start_stock": 300,
+    "lead_time": 3,
+    "review": 7,
+    "service": 0.95,
+    "unit_cost": 10.0,
+    "holding_per_unit_year": 2.0,
+    "order_cost": 20.0,
+    "shortage_cost": 8.0,
+    "policy": "weekly order-up-to: (forecast 7-day total + mean prior weekly error) x 10/7 + z x sd(prior 12 weekly-total errors) x sqrt(10/7)"
+  },
+  "disclosure": "Retrospective. The evaluation dates were scored in v1 and earlier project work; v2 adds baselines and fixes after seeing v1. Treat as a re-analysis, not a fresh prospective test.",
+  "data_validation": {
+    "status": "PASS",
+    "warnings": [],
+    "rows": 73100,
+    "missing_dates": 0,
+    "duplicates": 0
+  }
+}

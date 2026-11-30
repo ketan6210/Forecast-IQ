@@ -1,0 +1,38 @@
+{
+  "model": "train_median",
+  "window": "all",
+  "development": {
+    "model": "train_median",
+    "window": "all",
+    "stage": "development",
+    "cal_weeks": 12,
+    "cal_mode": "raw",
+    "weeks": 12,
+    "days": 84,
+    "WAPE": 0.63325413730952,
+    "MAE": 92.01785714285714,
+    "RMSE": 116.22693063469372,
+    "MASE": 0.7411013047212076,
+    "bias": -26.601190476190474,
+    "weekly_total_WAPE": 0.3259462559397018,
+    "median_week_WAPE": 0.6480091108843739,
+    "worst_week_WAPE": 1.326975476839237,
+    "corr_point_actual": -0.23795367902389936,
+    "point_std": 2.8610774000171486,
+    "P50_WAPE": 0.63325413730952,
+    "pinball_p10": 13.739166666666668,
+    "pinball_p50": 46.00892857142857,
+    "pinball_p90": 23.13773809523809,
+    "coverage_80": 0.7738095238095238,
+    "below_p10": 0.11904761904761904,
+    "above_p90": 0.10714285714285714,
+    "mean_width": 276.3583333333334,
+    "p10_zero_share": 0.0,
+    "pinball_mean": 27.62861111111111,
+    "w": "all"
+  },
+  "calibration": {
+    "weeks": 12,
+    "mode": "raw"
+  }
+}

@@ -1,0 +1,43 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 340' width='760' height='340' role='img' aria-label='Distribution of daily units sold'>
+<rect width='760' height='340' fill='#ffffff'/>
+<text x='58' y='22' font-size='15' font-weight='600' fill='#191919' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Distribution of daily units sold</text>
+<text x='58' y='40' font-size='12' fill='#666666' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Mean 143, median 123, CV 0.75. Wide and right-skewed: a point forecast will miss by a lot on most days</text>
+<line x1='58' x2='736' y1='288.0' y2='288.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='50' y='292.0' font-size='11' fill='#666666' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0</text>
+<line x1='58' x2='736' y1='243.0' y2='243.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='50' y='247.0' font-size='11' fill='#666666' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>25</text>
+<line x1='58' x2='736' y1='197.9' y2='197.9' stroke='#e6e6e6' stroke-width='1'/>
+<text x='50' y='201.9' font-size='11' fill='#666666' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>50</text>
+<line x1='58' x2='736' y1='152.9' y2='152.9' stroke='#e6e6e6' stroke-width='1'/>
+<text x='50' y='156.9' font-size='11' fill='#666666' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>75</text>
+<line x1='58' x2='736' y1='107.8' y2='107.8' stroke='#e6e6e6' stroke-width='1'/>
+<text x='50' y='111.8' font-size='11' fill='#666666' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>100</text>
+<text x='58.0' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0</text>
+<text x='200.7' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>100</text>
+<text x='343.5' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>200</text>
+<text x='486.2' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>300</text>
+<text x='628.9' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>400</text>
+<line x1='58' x2='736' y1='288.0' y2='288.0' stroke='#666666' stroke-width='1'/>
+<text x='397.0' y='330' font-size='12' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Units sold per day (25-unit bins)</text>
+<text transform='translate(14,188.0) rotate(-90)' font-size='12' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Days</text>
+<path d='M59.0,288.0 V164.1 Q59.0,160.1 63.0,160.1 H88.7 Q92.7,160.1 92.7,164.1 V288.0 Z' fill='#257de0'><title>0–25: 71 days</title></path>
+<path d='M94.7,288.0 V92.0 Q94.7,88.0 98.7,88.0 H124.4 Q128.4,88.0 128.4,92.0 V288.0 Z' fill='#257de0'><title>25–50: 111 days</title></path>
+<path d='M130.4,288.0 V158.7 Q130.4,154.7 134.4,154.7 H160.1 Q164.1,154.7 164.1,158.7 V288.0 Z' fill='#257de0'><title>50–75: 74 days</title></path>
+<path d='M166.1,288.0 V182.1 Q166.1,178.1 170.1,178.1 H195.7 Q199.7,178.1 199.7,182.1 V288.0 Z' fill='#257de0'><title>75–100: 61 days</title></path>
+<path d='M201.7,288.0 V201.9 Q201.7,197.9 205.7,197.9 H231.4 Q235.4,197.9 235.4,201.9 V288.0 Z' fill='#257de0'><title>100–125: 50 days</title></path>
+<path d='M237.4,288.0 V189.3 Q237.4,185.3 241.4,185.3 H267.1 Q271.1,185.3 271.1,189.3 V288.0 Z' fill='#257de0'><title>125–150: 57 days</title></path>
+<path d='M273.1,288.0 V178.5 Q273.1,174.5 277.1,174.5 H302.8 Q306.8,174.5 306.8,178.5 V288.0 Z' fill='#257de0'><title>150–175: 63 days</title></path>
+<path d='M308.8,288.0 V230.7 Q308.8,226.7 312.8,226.7 H338.5 Q342.5,226.7 342.5,230.7 V288.0 Z' fill='#257de0'><title>175–200: 34 days</title></path>
+<path d='M344.5,288.0 V218.1 Q344.5,214.1 348.5,214.1 H374.2 Q378.2,214.1 378.2,218.1 V288.0 Z' fill='#257de0'><title>200–225: 41 days</title></path>
+<path d='M380.2,288.0 V232.5 Q380.2,228.5 384.2,228.5 H409.8 Q413.8,228.5 413.8,232.5 V288.0 Z' fill='#257de0'><title>225–250: 33 days</title></path>
+<path d='M415.8,288.0 V230.7 Q415.8,226.7 419.8,226.7 H445.5 Q449.5,226.7 449.5,230.7 V288.0 Z' fill='#257de0'><title>250–275: 34 days</title></path>
+<path d='M451.5,288.0 V245.2 Q451.5,241.2 455.5,241.2 H481.2 Q485.2,241.2 485.2,245.2 V288.0 Z' fill='#257de0'><title>275–300: 26 days</title></path>
+<path d='M487.2,288.0 V252.4 Q487.2,248.4 491.2,248.4 H516.9 Q520.9,248.4 520.9,252.4 V288.0 Z' fill='#257de0'><title>300–325: 22 days</title></path>
+<path d='M522.9,288.0 V266.8 Q522.9,262.8 526.9,262.8 H552.6 Q556.6,262.8 556.6,266.8 V288.0 Z' fill='#257de0'><title>325–350: 14 days</title></path>
+<path d='M558.6,288.0 V263.2 Q558.6,259.2 562.6,259.2 H588.3 Q592.3,259.2 592.3,263.2 V288.0 Z' fill='#257de0'><title>350–375: 16 days</title></path>
+<path d='M594.3,288.0 V268.6 Q594.3,264.6 598.3,264.6 H623.9 Q627.9,264.6 627.9,268.6 V288.0 Z' fill='#257de0'><title>375–400: 13 days</title></path>
+<path d='M629.9,288.0 V283.0 Q629.9,279.0 633.9,279.0 H659.6 Q663.6,279.0 663.6,283.0 V288.0 Z' fill='#257de0'><title>400–425: 5 days</title></path>
+<path d='M665.6,288.0 V284.4 Q665.6,280.8 669.2,280.8 H695.7 Q699.3,280.8 699.3,284.4 V288.0 Z' fill='#257de0'><title>425–450: 4 days</title></path>
+<path d='M701.3,288.0 V286.2 Q701.3,284.4 703.1,284.4 H733.2 Q735.0,284.4 735.0,286.2 V288.0 Z' fill='#257de0'><title>450–475: 2 days</title></path>
+<line x1='58' x2='736' y1='288.0' y2='288.0' stroke='#666666' stroke-width='1.5' stroke-dasharray=''/>
+</svg>

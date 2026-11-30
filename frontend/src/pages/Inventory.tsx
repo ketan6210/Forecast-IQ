@@ -186,7 +186,17 @@ export default function Inventory({
   });
   const active = useRef<AbortController | null>(null);
   const importInput = useRef<HTMLInputElement>(null);
+  const comparisonResults = useRef<HTMLDivElement>(null);
+  const revealComparison = useRef(false);
   const datasetQuery = `dataset_id=${encodeURIComponent(dataset.dataset_id)}`;
+
+  useEffect(() => {
+    if (comparison && revealComparison.current) {
+      revealComparison.current = false;
+      comparisonResults.current?.scrollIntoView({ block: "start" });
+      comparisonResults.current?.focus({ preventScroll: true });
+    }
+  }, [comparison]);
 
   useEffect(() => {
     const controller = new AbortController();
@@ -927,7 +937,10 @@ export default function Inventory({
                           },
                           signal,
                         );
-                        if (!signal.aborted) setComparison(next);
+                        if (!signal.aborted) {
+                          revealComparison.current = true;
+                          setComparison(next);
+                        }
                       },
                     )
                   }
@@ -1100,28 +1113,35 @@ export default function Inventory({
             </p>
           </Panel>
           {comparison && (
-            <Panel
-              title="Policy cost / service comparison"
-              subtitle={comparison.objective}
+            <div
+              ref={comparisonResults}
+              tabIndex={-1}
+              role="region"
+              aria-label="Policy comparison results"
             >
-              <p>
-                <strong>
-                  Recommended policy:{" "}
-                  {comparison.recommended_policy ??
-                    "None feasible with complete costs"}
-                  .
-                </strong>{" "}
-                {comparison.recommendation_reason}
-              </p>
-              <PolicyTable rows={comparison.policies} />
-              <h4>Service-level candidates</h4>
-              <PolicyTable rows={comparison.service_level_comparison} />
-              <ul>
-                {comparison.notes.map((s) => (
-                  <li key={s}>{s}</li>
-                ))}
-              </ul>
-            </Panel>
+              <Panel
+                title="Policy cost / service comparison"
+                subtitle={comparison.objective}
+              >
+                <p>
+                  <strong>
+                    Recommended policy:{" "}
+                    {comparison.recommended_policy ??
+                      "None feasible with complete costs"}
+                    .
+                  </strong>{" "}
+                  {comparison.recommendation_reason}
+                </p>
+                <PolicyTable rows={comparison.policies} />
+                <h4>Service-level candidates</h4>
+                <PolicyTable rows={comparison.service_level_comparison} />
+                <ul>
+                  {comparison.notes.map((s) => (
+                    <li key={s}>{s}</li>
+                  ))}
+                </ul>
+              </Panel>
+            </div>
           )}
           {scenario && (
             <Panel title="What-if comparison" subtitle={scenario.note}>

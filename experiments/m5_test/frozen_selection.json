@@ -1,0 +1,15 @@
+{
+  "selected_model": "ets",
+  "development_metrics": {
+    "stage": "development",
+    "model": "ets",
+    "series": 30,
+    "days": 1680,
+    "WAPE": 0.35604087157805786,
+    "MAE": 8.861814907759815,
+    "RMSE": 13.43812013873205,
+    "bias_prediction_minus_actual": 0.11350961352493637,
+    "actual_units": 41815.0,
+    "predicted_units": 42005.696150721895
+  }
+}

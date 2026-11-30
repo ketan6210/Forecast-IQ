@@ -1,0 +1,14 @@
+{
+  "model": "xgboost",
+  "window": 365,
+  "stage": "development",
+  "weeks": 12,
+  "WAPE": 0.6575403315072057,
+  "MAE": 95.54687245686848,
+  "RMSE": 114.4474797316964,
+  "weekly_total_WAPE": 0.31734592313358634,
+  "bias_units_per_day": 17.534010205950057,
+  "worst_week_WAPE": 1.9947670668932007,
+  "median_week_WAPE": 0.6649408125656383,
+  "seconds": 0.3975709999212995
+}

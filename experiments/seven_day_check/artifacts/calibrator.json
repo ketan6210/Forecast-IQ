@@ -1,0 +1,35 @@
+{
+  "model_version": "2.0.0",
+  "training_timestamp": "2026-11-26T20:43:15.280105+00:00",
+  "forecast_horizon": 7,
+  "frequency": "D",
+  "external_features": [],
+  "dataset_id": "offline-retail",
+  "store_id": "S004",
+  "product_id": "P0016",
+  "training_date_range": {
+    "start": "2022-01-01",
+    "end": "2023-09-01",
+    "periods": 609
+  },
+  "dataset_sha256": "4237ceca2eff3a81f3a4b57f813c376a71d1aee7a24672c3f1bd417163313d5d",
+  "seed": 42,
+  "python": "3.12.13",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1"
+  },
+  "model_name": "calibrator",
+  "offsets": [
+    -153.0,
+    64.5,
+    174.0
+  ],
+  "residual_count": 20,
+  "file": "calibrator.joblib",
+  "sha256": "919605abf0fcace9cba58f37c99c8f8963177fbc9be17e220e352cda66f74959"
+}

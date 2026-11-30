@@ -1,0 +1,406 @@
+{
+  "seed": 20261124,
+  "horizon": 28,
+  "cohort": [
+    [
+      "kaggle",
+      "1",
+      "16",
+      1826
+    ],
+    [
+      "kaggle",
+      "1",
+      "19",
+      1826
+    ],
+    [
+      "kaggle",
+      "1",
+      "7",
+      1826
+    ],
+    [
+      "kaggle",
+      "10",
+      "15",
+      1826
+    ],
+    [
+      "kaggle",
+      "10",
+      "25",
+      1826
+    ],
+    [
+      "kaggle",
+      "10",
+      "38",
+      1826
+    ],
+    [
+      "kaggle",
+      "2",
+      "16",
+      1826
+    ],
+    [
+      "kaggle",
+      "2",
+      "42",
+      1826
+    ],
+    [
+      "kaggle",
+      "2",
+      "9",
+      1826
+    ],
+    [
+      "kaggle",
+      "3",
+      "28",
+      1826
+    ],
+    [
+      "kaggle",
+      "3",
+      "40",
+      1826
+    ],
+    [
+      "kaggle",
+      "3",
+      "43",
+      1826
+    ],
+    [
+      "kaggle",
+      "4",
+      "20",
+      1826
+    ],
+    [
+      "kaggle",
+      "4",
+      "28",
+      1826
+    ],
+    [
+      "kaggle",
+      "4",
+      "5",
+      1826
+    ],
+    [
+      "kaggle",
+      "5",
+      "1",
+      1826
+    ],
+    [
+      "kaggle",
+      "5",
+      "23",
+      1826
+    ],
+    [
+      "kaggle",
+      "5",
+      "48",
+      1826
+    ],
+    [
+      "kaggle",
+      "6",
+      "11",
+      1826
+    ],
+    [
+      "kaggle",
+      "6",
+      "29",
+      1826
+    ],
+    [
+      "kaggle",
+      "6",
+      "46",
+      1826
+    ],
+    [
+      "kaggle",
+      "7",
+      "13",
+      1826
+    ],
+    [
+      "kaggle",
+      "7",
+      "28",
+      1826
+    ],
+    [
+      "kaggle",
+      "7",
+      "8",
+      1826
+    ],
+    [
+      "kaggle",
+      "8",
+      "17",
+      1826
+    ],
+    [
+      "kaggle",
+      "8",
+      "20",
+      1826
+    ],
+    [
+      "kaggle",
+      "8",
+      "3",
+      1826
+    ],
+    [
+      "kaggle",
+      "9",
+      "20",
+      1826
+    ],
+    [
+      "kaggle",
+      "9",
+      "21",
+      1826
+    ],
+    [
+      "kaggle",
+      "9",
+      "47",
+      1826
+    ],
+    [
+      "retail",
+      "S001",
+      "P0002",
+      731
+    ],
+    [
+      "retail",
+      "S001",
+      "P0004",
+      731
+    ],
+    [
+      "retail",
+      "S001",
+      "P0007",
+      731
+    ],
+    [
+      "retail",
+      "S001",
+      "P0008",
+      731
+    ],
+    [
+      "retail",
+      "S001",
+      "P0012",
+      731
+    ],
+    [
+      "retail",
+      "S001",
+      "P0020",
+      731
+    ],
+    [
+      "retail",
+      "S002",
+      "P0005",
+      731
+    ],
+    [
+      "retail",
+      "S002",
+      "P0010",
+      731
+    ],
+    [
+      "retail",
+      "S002",
+      "P0011",
+      731
+    ],
+    [
+      "retail",
+      "S002",
+      "P0012",
+      731
+    ],
+    [
+      "retail",
+      "S002",
+      "P0016",
+      731
+    ],
+    [
+      "retail",
+      "S002",
+      "P0020",
+      731
+    ],
+    [
+      "retail",
+      "S003",
+      "P0001",
+      731
+    ],
+    [
+      "retail",
+      "S003",
+      "P0005",
+      731
+    ],
+    [
+      "retail",
+      "S003",
+      "P0008",
+      731
+    ],
+    [
+      "retail",
+      "S003",
+      "P0009",
+      731
+    ],
+    [
+      "retail",
+      "S003",
+      "P0015",
+      731
+    ],
+    [
+      "retail",
+      "S003",
+      "P0019",
+      731
+    ],
+    [
+      "retail",
+      "S004",
+      "P0002",
+      731
+    ],
+    [
+      "retail",
+      "S004",
+      "P0004",
+      731
+    ],
+    [
+      "retail",
+      "S004",
+      "P0005",
+      731
+    ],
+    [
+      "retail",
+      "S004",
+      "P0014",
+      731
+    ],
+    [
+      "retail",
+      "S004",
+      "P0016",
+      731
+    ],
+    [
+      "retail",
+      "S004",
+      "P0017",
+      731
+    ],
+    [
+      "retail",
+      "S005",
+      "P0002",
+      731
+    ],
+    [
+      "retail",
+      "S005",
+      "P0012",
+      731
+    ],
+    [
+      "retail",
+      "S005",
+      "P0013",
+      731
+    ],
+    [
+      "retail",
+      "S005",
+      "P0014",
+      731
+    ],
+    [
+      "retail",
+      "S005",
+      "P0015",
+      731
+    ],
+    [
+      "retail",
+      "S005",
+      "P0018",
+      731
+    ]
+  ],
+  "validation": "two disjoint 28-day folds preceding calibration",
+  "calibration": "56 observations, two prequential 28-day blocks",
+  "test": "last 28 observations, fixed-origin forecast",
+  "selection": "lowest pooled validation WAPE within statistical and tree families; no final test selection",
+  "hypotheses": "two-sided H0 paired expected loss difference = 0; H1 nonzero; positive control-minus-treatment is improvement",
+  "primary_metric": "pooled WAPE for forecasting; mean simulated operating cost for inventory",
+  "alpha": 0.05,
+  "practical_forecast_threshold": "at least 5% relative WAPE reduction; RMSE cannot worsen >5%; interval coverage >=70% as exploratory guardrail, nominal80%",
+  "inventory_threshold": "at least5% cost reduction; fill rate drop <=1 percentage point",
+  "inference": "joint-date circular block bootstrap, block7 primary and14 sensitivity, 4999 replicates; keeps all sampled series together; Holm across planned comparisons; C store-cluster exact sign-flip",
+  "power": "80% target, development-based block variance approximation for5% relative error improvement; not guaranteed and no post-hoc observed power",
+  "scope": "30 stratified series per dataset, descriptive full-catalog analysis; retrospective offline evaluation, not production A/B",
+  "features": {
+    "basic": "7 calendar +6 shifted demand lags; no external",
+    "full": "basic +7/14/28 shifted rolling means and stds; no external",
+    "external": "full +lag1 observed price, discount percent, combined holiday/promotion flag, competitor price; future values persisted from forecast origin; no realized holdout predictors"
+  },
+  "parameters": {
+    "lightgbm": {
+      "n_estimators": 80,
+      "num_leaves": 7,
+      "max_depth": 3,
+      "learning_rate": 0.05,
+      "min_child_samples": 10,
+      "reg_lambda": 1.0
+    },
+    "xgboost": {
+      "n_estimators": 80,
+      "max_depth": 2,
+      "learning_rate": 0.05,
+      "min_child_weight": 3,
+      "reg_lambda": 1.0
+    },
+    "nbeats": {
+      "epochs": 12
+    }
+  },
+  "inventory_assumptions": "synthetic USD unit10 holding2/unit/year ordering20/order shortage8/unit; lead3 coverage7 startingstock=ceil(7*last90mean), service95%; noEOQ annual demand unknown; neutral500pretest56day circularblock7 paths shared exactly by policies; actualtest replay secondary",
+  "learning_curve": "same LightGBM params, last20/40/60/80/100% prefix, fixed validation and final dates; training error teacher-forced in-sample; not directly comparable to recursive holdout",
+  "limitations": "Existing archived tests have already been inspected; results are retrospective. No preregistration with external registry. Short28day test; only4weekly blocks; cross-series/time joint dependence retained conditional on sampled catalog."
+}

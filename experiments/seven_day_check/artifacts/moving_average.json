@@ -1,0 +1,78 @@
+{
+  "model_version": "2.0.0",
+  "training_timestamp": "2026-11-26T20:43:15.280105+00:00",
+  "forecast_horizon": 7,
+  "frequency": "D",
+  "external_features": [],
+  "dataset_id": "offline-retail",
+  "store_id": "S004",
+  "product_id": "P0016",
+  "training_date_range": {
+    "start": "2022-01-01",
+    "end": "2023-09-01",
+    "periods": 609
+  },
+  "dataset_sha256": "4237ceca2eff3a81f3a4b57f813c376a71d1aee7a24672c3f1bd417163313d5d",
+  "seed": 42,
+  "python": "3.12.13",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1"
+  },
+  "model_name": "moving_average",
+  "features": [],
+  "hyperparameters": {},
+  "fitted_parameters": {},
+  "backtest_metrics": {
+    "mae": {
+      "mean": 91.84353741496598,
+      "median": 103.81632653061224,
+      "std": 42.429299467270894,
+      "best_fold": 1,
+      "worst_fold": 3,
+      "defined_folds": 3
+    },
+    "rmse": {
+      "mean": 111.70095129049595,
+      "median": 141.98641786150836,
+      "std": 52.92205759776398,
+      "best_fold": 1,
+      "worst_fold": 2,
+      "defined_folds": 3
+    },
+    "wape": {
+      "mean": 0.7193863986373792,
+      "median": 0.727906976744186,
+      "std": 0.019798722188474602,
+      "best_fold": 2,
+      "worst_fold": 3,
+      "defined_folds": 3
+    },
+    "smape": {
+      "mean": 0.7556913084522097,
+      "median": 0.8331474799695459,
+      "std": 0.14630740082507432,
+      "best_fold": 1,
+      "worst_fold": 2,
+      "defined_folds": 3
+    },
+    "mase": {
+      "mean": 0.7403369897504284,
+      "median": 0.836482911321539,
+      "std": 0.3431597157865209,
+      "best_fold": 1,
+      "worst_fold": 3,
+      "defined_folds": 3
+    }
+  },
+  "tuning_duration_seconds": 0.0008425830164924264,
+  "search_method": "single_configuration",
+  "tuning_seed": 42,
+  "production_fit_seconds": 5.0166971050202847e-05,
+  "file": "moving_average.joblib",
+  "sha256": "95a972324e61e89d4eea59aa15b9d20e47af6f6368311066551120479a27055f"
+}

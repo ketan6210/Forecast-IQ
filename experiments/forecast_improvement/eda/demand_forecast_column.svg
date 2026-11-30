@@ -1,0 +1,60 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 340' width='760' height='340' role='img' aria-label='Supplied ‘Demand Forecast’ minus actual units sold, all 73,100 rows'>
+<rect width='760' height='340' fill='#ffffff'/>
+<text x='58' y='22' font-size='15' font-weight='600' fill='#191919' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Supplied ‘Demand Forecast’ minus actual units sold, all 73,100 rows</text>
+<text x='58' y='40' font-size='12' fill='#666666' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Flat between −10 and +20 and empty outside: the column looks like actual demand plus uniform noise</text>
+<line x1='58' x2='736' y1='288.0' y2='288.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='50' y='292.0' font-size='11' fill='#666666' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0</text>
+<line x1='58' x2='736' y1='212.6' y2='212.6' stroke='#e6e6e6' stroke-width='1'/>
+<text x='50' y='216.6' font-size='11' fill='#666666' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>1,000</text>
+<line x1='58' x2='736' y1='137.2' y2='137.2' stroke='#e6e6e6' stroke-width='1'/>
+<text x='50' y='141.2' font-size='11' fill='#666666' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>2,000</text>
+<text x='97.9' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>-10</text>
+<text x='197.6' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>-5</text>
+<text x='297.3' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0</text>
+<text x='397.0' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>5</text>
+<text x='496.7' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>10</text>
+<text x='596.4' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>15</text>
+<text x='696.1' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>20</text>
+<line x1='58' x2='736' y1='288.0' y2='288.0' stroke='#666666' stroke-width='1'/>
+<text x='397.0' y='330' font-size='12' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Demand Forecast − Units Sold (1-unit bins)</text>
+<text transform='translate(14,188.0) rotate(-90)' font-size='12' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Rows</text>
+<path d='M59.0,288.0 V288.0 Q59.0,288.0 59.0,288.0 H76.9 Q76.9,288.0 76.9,288.0 V288.0 Z' fill='#257de0'><title>[-12, -11): 0 rows</title></path>
+<path d='M78.9,288.0 V288.0 Q78.9,288.0 78.9,288.0 H96.9 Q96.9,288.0 96.9,288.0 V288.0 Z' fill='#257de0'><title>[-11, -10): 0 rows</title></path>
+<path d='M98.9,288.0 V111.6 Q98.9,107.6 102.9,107.6 H112.8 Q116.8,107.6 116.8,111.6 V288.0 Z' fill='#257de0'><title>[-10, -9): 2,393 rows</title></path>
+<path d='M118.8,288.0 V108.7 Q118.8,104.7 122.8,104.7 H132.8 Q136.8,104.7 136.8,108.7 V288.0 Z' fill='#257de0'><title>[-9, -8): 2,431 rows</title></path>
+<path d='M138.8,288.0 V114.8 Q138.8,110.8 142.8,110.8 H152.7 Q156.7,110.8 156.7,114.8 V288.0 Z' fill='#257de0'><title>[-8, -7): 2,350 rows</title></path>
+<path d='M158.7,288.0 V111.4 Q158.7,107.4 162.7,107.4 H172.6 Q176.6,107.4 176.6,111.4 V288.0 Z' fill='#257de0'><title>[-7, -6): 2,395 rows</title></path>
+<path d='M178.6,288.0 V105.4 Q178.6,101.4 182.6,101.4 H192.6 Q196.6,101.4 196.6,105.4 V288.0 Z' fill='#257de0'><title>[-6, -5): 2,474 rows</title></path>
+<path d='M198.6,288.0 V110.3 Q198.6,106.3 202.6,106.3 H212.5 Q216.5,106.3 216.5,110.3 V288.0 Z' fill='#257de0'><title>[-5, -4): 2,410 rows</title></path>
+<path d='M218.5,288.0 V101.5 Q218.5,97.5 222.5,97.5 H232.5 Q236.5,97.5 236.5,101.5 V288.0 Z' fill='#257de0'><title>[-4, -3): 2,526 rows</title></path>
+<path d='M238.5,288.0 V110.4 Q238.5,106.4 242.5,106.4 H252.4 Q256.4,106.4 256.4,110.4 V288.0 Z' fill='#257de0'><title>[-3, -2): 2,408 rows</title></path>
+<path d='M258.4,288.0 V108.5 Q258.4,104.5 262.4,104.5 H272.4 Q276.4,104.5 276.4,108.5 V288.0 Z' fill='#257de0'><title>[-2, -1): 2,434 rows</title></path>
+<path d='M278.4,288.0 V105.7 Q278.4,101.7 282.4,101.7 H292.3 Q296.3,101.7 296.3,105.7 V288.0 Z' fill='#257de0'><title>[-1, 0): 2,471 rows</title></path>
+<path d='M298.3,288.0 V110.6 Q298.3,106.6 302.3,106.6 H312.2 Q316.2,106.6 316.2,110.6 V288.0 Z' fill='#257de0'><title>[0, 1): 2,405 rows</title></path>
+<path d='M318.2,288.0 V106.0 Q318.2,102.0 322.2,102.0 H332.2 Q336.2,102.0 336.2,106.0 V288.0 Z' fill='#257de0'><title>[1, 2): 2,466 rows</title></path>
+<path d='M338.2,288.0 V110.1 Q338.2,106.1 342.2,106.1 H352.1 Q356.1,106.1 356.1,110.1 V288.0 Z' fill='#257de0'><title>[2, 3): 2,412 rows</title></path>
+<path d='M358.1,288.0 V103.9 Q358.1,99.9 362.1,99.9 H372.1 Q376.1,99.9 376.1,103.9 V288.0 Z' fill='#257de0'><title>[3, 4): 2,495 rows</title></path>
+<path d='M378.1,288.0 V104.2 Q378.1,100.2 382.1,100.2 H392.0 Q396.0,100.2 396.0,104.2 V288.0 Z' fill='#257de0'><title>[4, 5): 2,490 rows</title></path>
+<path d='M398.0,288.0 V111.2 Q398.0,107.2 402.0,107.2 H411.9 Q415.9,107.2 415.9,111.2 V288.0 Z' fill='#257de0'><title>[5, 6): 2,398 rows</title></path>
+<path d='M417.9,288.0 V106.7 Q417.9,102.7 421.9,102.7 H431.9 Q435.9,102.7 435.9,106.7 V288.0 Z' fill='#257de0'><title>[6, 7): 2,458 rows</title></path>
+<path d='M437.9,288.0 V109.5 Q437.9,105.5 441.9,105.5 H451.8 Q455.8,105.5 455.8,109.5 V288.0 Z' fill='#257de0'><title>[7, 8): 2,420 rows</title></path>
+<path d='M457.8,288.0 V109.1 Q457.8,105.1 461.8,105.1 H471.8 Q475.8,105.1 475.8,109.1 V288.0 Z' fill='#257de0'><title>[8, 9): 2,426 rows</title></path>
+<path d='M477.8,288.0 V112.0 Q477.8,108.0 481.8,108.0 H491.7 Q495.7,108.0 495.7,112.0 V288.0 Z' fill='#257de0'><title>[9, 10): 2,387 rows</title></path>
+<path d='M497.7,288.0 V104.6 Q497.7,100.6 501.7,100.6 H511.6 Q515.6,100.6 515.6,104.6 V288.0 Z' fill='#257de0'><title>[10, 11): 2,485 rows</title></path>
+<path d='M517.6,288.0 V106.0 Q517.6,102.0 521.6,102.0 H531.6 Q535.6,102.0 535.6,106.0 V288.0 Z' fill='#257de0'><title>[11, 12): 2,467 rows</title></path>
+<path d='M537.6,288.0 V113.1 Q537.6,109.1 541.6,109.1 H551.5 Q555.5,109.1 555.5,113.1 V288.0 Z' fill='#257de0'><title>[12, 13): 2,373 rows</title></path>
+<path d='M557.5,288.0 V114.9 Q557.5,110.9 561.5,110.9 H571.5 Q575.5,110.9 575.5,114.9 V288.0 Z' fill='#257de0'><title>[13, 14): 2,348 rows</title></path>
+<path d='M577.5,288.0 V110.3 Q577.5,106.3 581.5,106.3 H591.4 Q595.4,106.3 595.4,110.3 V288.0 Z' fill='#257de0'><title>[14, 15): 2,409 rows</title></path>
+<path d='M597.4,288.0 V106.3 Q597.4,102.3 601.4,102.3 H611.4 Q615.4,102.3 615.4,106.3 V288.0 Z' fill='#257de0'><title>[15, 16): 2,462 rows</title></path>
+<path d='M617.4,288.0 V108.3 Q617.4,104.3 621.4,104.3 H631.3 Q635.3,104.3 635.3,108.3 V288.0 Z' fill='#257de0'><title>[16, 17): 2,436 rows</title></path>
+<path d='M637.3,288.0 V106.1 Q637.3,102.1 641.3,102.1 H651.2 Q655.2,102.1 655.2,106.1 V288.0 Z' fill='#257de0'><title>[17, 18): 2,465 rows</title></path>
+<path d='M657.2,288.0 V102.5 Q657.2,98.5 661.2,98.5 H671.2 Q675.2,98.5 675.2,102.5 V288.0 Z' fill='#257de0'><title>[18, 19): 2,513 rows</title></path>
+<path d='M677.2,288.0 V104.3 Q677.2,100.3 681.2,100.3 H691.1 Q695.1,100.3 695.1,104.3 V288.0 Z' fill='#257de0'><title>[19, 20): 2,489 rows</title></path>
+<path d='M697.1,288.0 V287.8 Q697.1,287.7 697.3,287.7 H714.9 Q715.1,287.7 715.1,287.8 V288.0 Z' fill='#257de0'><title>[20, 21): 4 rows</title></path>
+<path d='M717.1,288.0 V288.0 Q717.1,288.0 717.1,288.0 H735.0 Q735.0,288.0 735.0,288.0 V288.0 Z' fill='#257de0'><title>[21, 22): 0 rows</title></path>
+<line x1='58' x2='736' y1='104.3' y2='104.3' stroke='#f47230' stroke-width='2' stroke-dasharray='5 3'/>
+<rect x='61' y='61' width='10' height='10' rx='2' fill='#257de0'/>
+<text x='79' y='70' font-size='11' fill='#191919' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Observed rows</text>
+<line x1='181' x2='197' y1='66' y2='66' stroke='#f47230' stroke-width='2' stroke-dasharray='4 3'/>
+<text x='202' y='70' font-size='11' fill='#191919' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Uniform(−10, 20) expectation</text>
+</svg>

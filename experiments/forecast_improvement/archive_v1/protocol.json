@@ -1,0 +1,25 @@
+{
+  "series": "S004/P0016",
+  "seed": 20261126,
+  "development": "first12 of last24 nonoverlapping7-day windows",
+  "evaluation": "last12 nonoverlapping7-day windows",
+  "candidates": [
+    "naive",
+    "seasonal_naive",
+    "moving_average",
+    "ets",
+    "lightgbm",
+    "xgboost",
+    "lgb_basic",
+    "lgb_external"
+  ],
+  "training_windows": [
+    90,
+    180,
+    365,
+    0
+  ],
+  "selection": "pooled development WAPE, ties name/window; evaluate frozen choice on later12 weeks",
+  "guardrails": "report RMSE, weeklytotal error, pairedweek uncertainty; no promise of guaranteed improvement",
+  "caveat": "Retrospective: some dates inspected in earlier work. No clean prospective confirmation claim."
+}

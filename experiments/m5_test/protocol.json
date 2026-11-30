@@ -1,0 +1,31 @@
+{
+  "dataset": "M5 Forecasting Accuracy",
+  "seed": 20261126,
+  "horizon_days": 28,
+  "training_window_days": 365,
+  "models": [
+    "naive",
+    "seasonal_naive",
+    "moving_average",
+    "ets",
+    "lightgbm",
+    "xgboost"
+  ],
+  "split": "four consecutive 28-day origins; first two development, last two frozen evaluation",
+  "sample": {
+    "source_rows": 30490,
+    "days": 1941,
+    "sample_series": 30,
+    "selection": "highest prior-90-day volume item within each store/category cell, ending before the first forecast origin",
+    "stores": 10,
+    "categories": 3,
+    "first_date": "2011-01-29",
+    "last_date": "2016-05-22"
+  },
+  "limitations": [
+    "30 active series are a stratified diagnostic sample, not the full 30,490-series M5 score.",
+    "Selection favors active items, so results do not represent intermittent/low-volume SKUs.",
+    "M5 official WRMSSE and hierarchy aggregation are outside this diagnostic.",
+    "Calendar and price files were inspected, but this run tests the app's demand/calendar models; it does not use future price/event covariates."
+  ]
+}

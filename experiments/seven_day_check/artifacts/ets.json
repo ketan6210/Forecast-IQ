@@ -1,0 +1,82 @@
+{
+  "model_version": "2.0.0",
+  "training_timestamp": "2026-11-26T20:43:15.280105+00:00",
+  "forecast_horizon": 7,
+  "frequency": "D",
+  "external_features": [],
+  "dataset_id": "offline-retail",
+  "store_id": "S004",
+  "product_id": "P0016",
+  "training_date_range": {
+    "start": "2022-01-01",
+    "end": "2023-09-01",
+    "periods": 609
+  },
+  "dataset_sha256": "4237ceca2eff3a81f3a4b57f813c376a71d1aee7a24672c3f1bd417163313d5d",
+  "seed": 42,
+  "python": "3.12.13",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.9.1",
+    "statsmodels": "0.15.0",
+    "lightgbm": "4.7.0",
+    "xgboost": "3.4.1"
+  },
+  "model_name": "ets",
+  "features": [],
+  "hyperparameters": {},
+  "fitted_parameters": {
+    "trend": "add",
+    "seasonal": null,
+    "seasonal_periods": null
+  },
+  "backtest_metrics": {
+    "mae": {
+      "mean": 103.90358655726561,
+      "median": 94.92683330721836,
+      "std": 20.10339297796091,
+      "best_fold": 1,
+      "worst_fold": 3,
+      "defined_folds": 3
+    },
+    "rmse": {
+      "mean": 115.8092201292243,
+      "median": 112.44511454385167,
+      "std": 24.745510201727182,
+      "best_fold": 1,
+      "worst_fold": 3,
+      "defined_folds": 3
+    },
+    "wape": {
+      "mean": 0.9443035938851033,
+      "median": 0.7331020077559142,
+      "std": 0.4515173916549234,
+      "best_fold": 2,
+      "worst_fold": 1,
+      "defined_folds": 3
+    },
+    "smape": {
+      "mean": 0.800500265908091,
+      "median": 0.8329360635347298,
+      "std": 0.10100843697453847,
+      "best_fold": 2,
+      "worst_fold": 1,
+      "defined_folds": 3
+    },
+    "mase": {
+      "mean": 0.8371993744572652,
+      "median": 0.7648572872971232,
+      "std": 0.1637067553803236,
+      "best_fold": 1,
+      "worst_fold": 3,
+      "defined_folds": 3
+    }
+  },
+  "tuning_duration_seconds": 0.023908625007607043,
+  "search_method": "single_configuration",
+  "tuning_seed": 42,
+  "production_fit_seconds": 0.007091915991622955,
+  "file": "ets.joblib",
+  "sha256": "17053c0f5c07a09346d5f2a29ce7ee338b290fa804059fa9c52be56920f9f4d2"
+}

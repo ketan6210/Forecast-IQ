@@ -1,0 +1,89 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 760 340' width='760' height='340' role='img' aria-label='Autocorrelation of daily demand, lags 1–60'>
+<rect width='760' height='340' fill='#ffffff'/>
+<text x='58' y='22' font-size='15' font-weight='600' fill='#191919' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Autocorrelation of daily demand, lags 1–60</text>
+<text x='58' y='40' font-size='12' fill='#666666' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Dashed lines: ±1.96/√n white-noise band. 3 of 60 lags fall outside it (≈3 expected by chance)</text>
+<line x1='58' x2='736' y1='288.0' y2='288.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='50' y='292.0' font-size='11' fill='#666666' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>-0.2</text>
+<line x1='58' x2='736' y1='238.0' y2='238.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='50' y='242.0' font-size='11' fill='#666666' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>-0.1</text>
+<line x1='58' x2='736' y1='188.0' y2='188.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='50' y='192.0' font-size='11' fill='#666666' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0</text>
+<line x1='58' x2='736' y1='138.0' y2='138.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='50' y='142.0' font-size='11' fill='#666666' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0.1</text>
+<line x1='58' x2='736' y1='88.0' y2='88.0' stroke='#e6e6e6' stroke-width='1'/>
+<text x='50' y='92.0' font-size='11' fill='#666666' text-anchor='end' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>0.2</text>
+<text x='63.6' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>1</text>
+<text x='131.4' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>7</text>
+<text x='210.6' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>14</text>
+<text x='289.6' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>21</text>
+<text x='368.8' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>28</text>
+<text x='447.8' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>35</text>
+<text x='527.0' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>42</text>
+<text x='606.0' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>49</text>
+<text x='685.1' y='304' font-size='11' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>56</text>
+<line x1='58' x2='736' y1='188.0' y2='188.0' stroke='#666666' stroke-width='1'/>
+<text x='397.0' y='330' font-size='12' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Lag (days)</text>
+<text transform='translate(14,188.0) rotate(-90)' font-size='12' fill='#666666' text-anchor='middle' font-family='-apple-system,Segoe UI,Helvetica,Arial,sans-serif'>Autocorrelation</text>
+<path d='M61.3,188.0 V170.9 Q61.3,168.5 63.7,168.5 H63.7 Q66.0,168.5 66.0,170.9 V188.0 Z' fill='#257de0'><title>lag 1: 0.039</title></path>
+<path d='M72.6,188.0 V179.2 Q72.6,176.8 75.0,176.8 H75.0 Q77.3,176.8 77.3,179.2 V188.0 Z' fill='#257de0'><title>lag 2: 0.022</title></path>
+<path d='M83.9,188.0 V198.9 Q83.9,201.2 86.2,201.2 H86.2 Q88.6,201.2 88.6,198.9 V188.0 Z' fill='#257de0'><title>lag 3: -0.026</title></path>
+<path d='M95.2,188.0 V190.0 Q95.2,191.9 97.1,191.9 H98.0 Q99.9,191.9 99.9,190.0 V188.0 Z' fill='#257de0'><title>lag 4: -0.008</title></path>
+<path d='M106.5,188.0 V208.8 Q106.5,211.2 108.9,211.2 H108.9 Q111.2,211.2 111.2,208.8 V188.0 Z' fill='#257de0'><title>lag 5: -0.046</title></path>
+<path d='M117.8,188.0 V210.0 Q117.8,212.4 120.2,212.4 H120.2 Q122.5,212.4 122.5,210.0 V188.0 Z' fill='#257de0'><title>lag 6: -0.049</title></path>
+<path d='M129.1,188.0 V197.5 Q129.1,199.9 131.4,199.9 H131.4 Q133.8,199.9 133.8,197.5 V188.0 Z' fill='#257de0'><title>lag 7: -0.024</title></path>
+<path d='M140.4,188.0 V201.5 Q140.4,203.9 142.8,203.9 H142.8 Q145.1,203.9 145.1,201.5 V188.0 Z' fill='#257de0'><title>lag 8: -0.032</title></path>
+<path d='M151.7,188.0 V175.1 Q151.7,172.7 154.1,172.7 H154.1 Q156.4,172.7 156.4,175.1 V188.0 Z' fill='#257de0'><title>lag 9: 0.031</title></path>
+<path d='M163.0,188.0 V182.5 Q163.0,180.1 165.3,180.1 H165.3 Q167.7,180.1 167.7,182.5 V188.0 Z' fill='#257de0'><title>lag 10: 0.016</title></path>
+<path d='M174.3,188.0 V195.7 Q174.3,198.1 176.7,198.1 H176.7 Q179.0,198.1 179.0,195.7 V188.0 Z' fill='#257de0'><title>lag 11: -0.020</title></path>
+<path d='M185.6,188.0 V183.6 Q185.6,181.2 187.9,181.2 H187.9 Q190.3,181.2 190.3,183.6 V188.0 Z' fill='#257de0'><title>lag 12: 0.014</title></path>
+<path d='M196.9,188.0 V208.5 Q196.9,210.9 199.2,210.9 H199.2 Q201.6,210.9 201.6,208.5 V188.0 Z' fill='#257de0'><title>lag 13: -0.046</title></path>
+<path d='M208.2,188.0 V180.4 Q208.2,178.0 210.6,178.0 H210.6 Q212.9,178.0 212.9,180.4 V188.0 Z' fill='#257de0'><title>lag 14: 0.020</title></path>
+<path d='M219.5,188.0 V203.8 Q219.5,206.1 221.9,206.1 H221.9 Q224.2,206.1 224.2,203.8 V188.0 Z' fill='#257de0'><title>lag 15: -0.036</title></path>
+<path d='M230.8,188.0 V170.4 Q230.8,168.1 233.2,168.1 H233.2 Q235.5,168.1 235.5,170.4 V188.0 Z' fill='#257de0'><title>lag 16: 0.040</title></path>
+<path d='M242.1,188.0 V187.1 Q242.1,186.2 243.0,186.2 H245.9 Q246.8,186.2 246.8,187.1 V188.0 Z' fill='#257de0'><title>lag 17: 0.004</title></path>
+<path d='M253.4,188.0 V186.9 Q253.4,185.9 254.4,185.9 H257.1 Q258.1,185.9 258.1,186.9 V188.0 Z' fill='#257de0'><title>lag 18: 0.004</title></path>
+<path d='M264.7,188.0 V194.4 Q264.7,196.8 267.1,196.8 H267.1 Q269.4,196.8 269.4,194.4 V188.0 Z' fill='#257de0'><title>lag 19: -0.018</title></path>
+<path d='M276.0,188.0 V185.0 Q276.0,182.6 278.4,182.6 H278.4 Q280.7,182.6 280.7,185.0 V188.0 Z' fill='#257de0'><title>lag 20: 0.011</title></path>
+<path d='M287.3,188.0 V206.8 Q287.3,209.2 289.6,209.2 H289.6 Q292.0,209.2 292.0,206.8 V188.0 Z' fill='#257de0'><title>lag 21: -0.042</title></path>
+<path d='M298.6,188.0 V190.3 Q298.6,192.7 300.9,192.7 H301.0 Q303.3,192.7 303.3,190.3 V188.0 Z' fill='#257de0'><title>lag 22: -0.009</title></path>
+<path d='M309.9,188.0 V172.8 Q309.9,170.5 312.2,170.5 H312.2 Q314.6,170.5 314.6,172.8 V188.0 Z' fill='#257de0'><title>lag 23: 0.035</title></path>
+<path d='M321.2,188.0 V152.3 Q321.2,149.9 323.5,149.9 H323.5 Q325.9,149.9 325.9,152.3 V188.0 Z' fill='#257de0'><title>lag 24: 0.076</title></path>
+<path d='M332.5,188.0 V202.4 Q332.5,204.8 334.9,204.8 H334.9 Q337.2,204.8 337.2,202.4 V188.0 Z' fill='#257de0'><title>lag 25: -0.034</title></path>
+<path d='M343.8,188.0 V171.0 Q343.8,168.6 346.1,168.6 H346.1 Q348.5,168.6 348.5,171.0 V188.0 Z' fill='#257de0'><title>lag 26: 0.039</title></path>
+<path d='M355.1,188.0 V209.9 Q355.1,212.3 357.4,212.3 H357.4 Q359.8,212.3 359.8,209.9 V188.0 Z' fill='#257de0'><title>lag 27: -0.049</title></path>
+<path d='M366.4,188.0 V191.3 Q366.4,193.6 368.8,193.6 H368.8 Q371.1,193.6 371.1,191.3 V188.0 Z' fill='#257de0'><title>lag 28: -0.011</title></path>
+<path d='M377.7,188.0 V177.0 Q377.7,174.6 380.0,174.6 H380.0 Q382.4,174.6 382.4,177.0 V188.0 Z' fill='#257de0'><title>lag 29: 0.027</title></path>
+<path d='M389.0,188.0 V187.0 Q389.0,186.0 390.0,186.0 H392.7 Q393.7,186.0 393.7,187.0 V188.0 Z' fill='#257de0'><title>lag 30: 0.004</title></path>
+<path d='M400.3,188.0 V148.2 Q400.3,145.8 402.6,145.8 H402.6 Q405.0,145.8 405.0,148.2 V188.0 Z' fill='#257de0'><title>lag 31: 0.084</title></path>
+<path d='M411.6,188.0 V200.7 Q411.6,203.1 413.9,203.1 H413.9 Q416.3,203.1 416.3,200.7 V188.0 Z' fill='#257de0'><title>lag 32: -0.030</title></path>
+<path d='M422.9,188.0 V188.3 Q422.9,188.7 423.2,188.7 H427.3 Q427.6,188.7 427.6,188.3 V188.0 Z' fill='#257de0'><title>lag 33: -0.001</title></path>
+<path d='M434.2,188.0 V196.9 Q434.2,199.3 436.5,199.3 H436.5 Q438.9,199.3 438.9,196.9 V188.0 Z' fill='#257de0'><title>lag 34: -0.023</title></path>
+<path d='M445.5,188.0 V197.2 Q445.5,199.6 447.9,199.6 H447.9 Q450.2,199.6 450.2,197.2 V188.0 Z' fill='#257de0'><title>lag 35: -0.023</title></path>
+<path d='M456.8,188.0 V182.2 Q456.8,179.8 459.1,179.8 H459.1 Q461.5,179.8 461.5,182.2 V188.0 Z' fill='#257de0'><title>lag 36: 0.016</title></path>
+<path d='M468.1,188.0 V211.8 Q468.1,214.1 470.5,214.1 H470.5 Q472.8,214.1 472.8,211.8 V188.0 Z' fill='#257de0'><title>lag 37: -0.052</title></path>
+<path d='M479.4,188.0 V189.4 Q479.4,190.8 480.7,190.8 H482.8 Q484.1,190.8 484.1,189.4 V188.0 Z' fill='#257de0'><title>lag 38: -0.006</title></path>
+<path d='M490.7,188.0 V179.6 Q490.7,177.3 493.0,177.3 H493.0 Q495.4,177.3 495.4,179.6 V188.0 Z' fill='#257de0'><title>lag 39: 0.021</title></path>
+<path d='M502.0,188.0 V144.2 Q502.0,141.8 504.4,141.8 H504.4 Q506.7,141.8 506.7,144.2 V188.0 Z' fill='#257de0'><title>lag 40: 0.092</title></path>
+<path d='M513.3,188.0 V199.1 Q513.3,201.5 515.6,201.5 H515.6 Q518.0,201.5 518.0,199.1 V188.0 Z' fill='#257de0'><title>lag 41: -0.027</title></path>
+<path d='M524.6,188.0 V177.1 Q524.6,174.7 527.0,174.7 H527.0 Q529.3,174.7 529.3,177.1 V188.0 Z' fill='#257de0'><title>lag 42: 0.027</title></path>
+<path d='M535.9,188.0 V198.6 Q535.9,201.0 538.2,201.0 H538.2 Q540.6,201.0 540.6,198.6 V188.0 Z' fill='#257de0'><title>lag 43: -0.026</title></path>
+<path d='M547.2,188.0 V213.1 Q547.2,215.5 549.6,215.5 H549.6 Q551.9,215.5 551.9,213.1 V188.0 Z' fill='#257de0'><title>lag 44: -0.055</title></path>
+<path d='M558.5,188.0 V200.9 Q558.5,203.3 560.9,203.3 H560.9 Q563.2,203.3 563.2,200.9 V188.0 Z' fill='#257de0'><title>lag 45: -0.031</title></path>
+<path d='M569.8,188.0 V208.3 Q569.8,210.7 572.1,210.7 H572.1 Q574.5,210.7 574.5,208.3 V188.0 Z' fill='#257de0'><title>lag 46: -0.045</title></path>
+<path d='M581.1,188.0 V189.1 Q581.1,190.1 582.1,190.1 H584.8 Q585.8,190.1 585.8,189.1 V188.0 Z' fill='#257de0'><title>lag 47: -0.004</title></path>
+<path d='M592.4,188.0 V160.7 Q592.4,158.3 594.8,158.3 H594.8 Q597.1,158.3 597.1,160.7 V188.0 Z' fill='#257de0'><title>lag 48: 0.059</title></path>
+<path d='M603.7,188.0 V187.3 Q603.7,186.6 604.4,186.6 H607.7 Q608.4,186.6 608.4,187.3 V188.0 Z' fill='#257de0'><title>lag 49: 0.003</title></path>
+<path d='M615.0,188.0 V192.4 Q615.0,194.8 617.4,194.8 H617.4 Q619.7,194.8 619.7,192.4 V188.0 Z' fill='#257de0'><title>lag 50: -0.014</title></path>
+<path d='M626.3,188.0 V204.5 Q626.3,206.9 628.6,206.9 H628.6 Q631.0,206.9 631.0,204.5 V188.0 Z' fill='#257de0'><title>lag 51: -0.038</title></path>
+<path d='M637.6,188.0 V183.0 Q637.6,180.7 640.0,180.7 H640.0 Q642.3,180.7 642.3,183.0 V188.0 Z' fill='#257de0'><title>lag 52: 0.015</title></path>
+<path d='M648.9,188.0 V207.8 Q648.9,210.2 651.2,210.2 H651.2 Q653.6,210.2 653.6,207.8 V188.0 Z' fill='#257de0'><title>lag 53: -0.044</title></path>
+<path d='M660.2,188.0 V188.7 Q660.2,189.5 660.9,189.5 H664.2 Q664.9,189.5 664.9,188.7 V188.0 Z' fill='#257de0'><title>lag 54: -0.003</title></path>
+<path d='M671.5,188.0 V176.7 Q671.5,174.4 673.9,174.4 H673.9 Q676.2,174.4 676.2,176.7 V188.0 Z' fill='#257de0'><title>lag 55: 0.027</title></path>
+<path d='M682.8,188.0 V191.4 Q682.8,193.8 685.1,193.8 H685.1 Q687.5,193.8 687.5,191.4 V188.0 Z' fill='#257de0'><title>lag 56: -0.012</title></path>
+<path d='M694.1,188.0 V216.1 Q694.1,218.4 696.5,218.4 H696.5 Q698.8,218.4 698.8,216.1 V188.0 Z' fill='#257de0'><title>lag 57: -0.061</title></path>
+<path d='M705.4,188.0 V181.6 Q705.4,179.2 707.8,179.2 H707.8 Q710.1,179.2 710.1,181.6 V188.0 Z' fill='#257de0'><title>lag 58: 0.018</title></path>
+<path d='M716.7,188.0 V184.3 Q716.7,181.9 719.0,181.9 H719.0 Q721.4,181.9 721.4,184.3 V188.0 Z' fill='#257de0'><title>lag 59: 0.012</title></path>
+<path d='M728.0,188.0 V189.5 Q728.0,190.9 729.4,190.9 H731.3 Q732.7,190.9 732.7,189.5 V188.0 Z' fill='#257de0'><title>lag 60: -0.006</title></path>
+<line x1='58' x2='736' y1='151.8' y2='151.8' stroke='#666666' stroke-width='1.5' stroke-dasharray='4 3'/>
+<line x1='58' x2='736' y1='224.2' y2='224.2' stroke='#666666' stroke-width='1.5' stroke-dasharray='4 3'/>
+</svg>

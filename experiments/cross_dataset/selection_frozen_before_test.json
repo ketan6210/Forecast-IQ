@@ -1,0 +1,124 @@
+{
+  "kaggle": {
+    "statistical": "ets",
+    "tree": "lightgbm",
+    "scores": {
+      "naive": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.26618829097249497
+      },
+      "seasonal_naive": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.1414146252670505
+      },
+      "moving_average": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.14558615621069523
+      },
+      "ets": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.11046424389293222
+      },
+      "arima": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.1600911899870261
+      },
+      "sarima": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.13761064575134063
+      },
+      "lightgbm": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.10627207906145736
+      },
+      "xgboost": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.106508945886791
+      },
+      "nbeats": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.11551899482888657
+      },
+      "lgb_basic": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.10665695735696534
+      },
+      "lgb_external": {
+        "successful_folds": 0,
+        "total_folds": 0,
+        "pooled_wape": null
+      }
+    }
+  },
+  "retail": {
+    "statistical": "ets",
+    "tree": "xgboost",
+    "scores": {
+      "naive": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 1.0123796487055754
+      },
+      "seasonal_naive": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.8993865483087445
+      },
+      "moving_average": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.7171775033036321
+      },
+      "ets": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.6909525826442771
+      },
+      "arima": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.6913236813777827
+      },
+      "sarima": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.6913236813777827
+      },
+      "lightgbm": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.7272322642297927
+      },
+      "xgboost": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.7231592332246678
+      },
+      "nbeats": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.718090102821901
+      },
+      "lgb_basic": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.6940288888951399
+      },
+      "lgb_external": {
+        "successful_folds": 60,
+        "total_folds": 60,
+        "pooled_wape": 0.7270696381020817
+      }
+    }
+  }
+}

@@ -54,6 +54,28 @@ def ingest(
             }.items():
                 if canonical not in frame and mapping.get(canonical, canonical) == canonical:
                     mapping[canonical] = alias
+        # Retail inventory exports use display labels rather than canonical headers.
+        # Require the historical-sales schema, and never treat Demand Forecast as sales.
+        if {"Date", "Store ID", "Product ID", "Units Sold"}.issubset(frame.columns):
+            for canonical, alias in {
+                "date": "Date",
+                "store_id": "Store ID",
+                "product_id": "Product ID",
+                "units_sold": "Units Sold",
+                "price": "Price",
+                "category": "Category",
+                "region": "Region",
+                "inventory": "Inventory Level",
+            }.items():
+                if (
+                    alias in frame
+                    and canonical not in frame
+                    and mapping.get(canonical, canonical) == canonical
+                ):
+                    mapping[canonical] = alias
+            # Discount is a percentage in this schema, not the canonical fraction.
+            # Holiday/Promotion does not distinguish the two canonical event flags.
+            # Retain both source columns without silently reinterpreting them.
         renames = {}
         for canonical, source in mapping.items():
             if source == "__single__" and canonical in {"store_id", "product_id"}:
